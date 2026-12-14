@@ -550,6 +550,15 @@ html[data-theme="dark"] .v-b .still-top .fr{border-color:#f6f3ec;background:#f6f
   .v-a .still-top .qt,.v-c .still-top .qt{position:static;background:none;color:#111;text-shadow:none;padding:.6rem 0}
   .v-b .still-top .qt{border:0}
 }
+
+/* ===== v4: 꼭지 사이 컷은 연출 없이 책 속 사진처럼 ===== */
+.pillow{background:none;min-height:0;display:block;padding:0;margin:2.6rem 0 2.8rem}
+.pillow .fr{width:min(520px,calc(100% - 3.2rem));margin:0 auto}
+.js .pillow .fr,.js .pillow .pc,.js .pillow.in .fr,.js .pillow.in .pc{opacity:1;transition:none}
+.pillow .pc{justify-content:center;margin:.7rem 0 0;color:var(--muted)}
+.pillow .pc span:last-child{color:var(--accent)}
+.has-pillow{padding-bottom:0}
+@media (max-width:520px){ .pillow .fr{width:100%} .pillow{margin-top:2rem} }
 </style></head>
 <body>
 <div id="opening" aria-hidden="true"><div class="op-card"><div class="op-t1">오즈 야스지로는</div><div class="op-t2">왜 대단한가</div><div class="op-sub">행동영화 · 인문학</div></div><div class="op-skip">화면을 누르면 건너뜁니다</div></div>
@@ -1496,7 +1505,7 @@ html[data-theme="dark"] .v-b .still-top .fr{border-color:#f6f3ec;background:#f6f
 <p>같은 길을 매일 달리는 것도 그렇습니다. 반복 안에서 어제와 오늘의 차이를 볼 줄 알아야 합니다. 그러려면 반복이 필요합니다. 그런데 반복하는 일 자체에만 의의를 두면 또 그 안에 갇힐 수 있습니다. 반복을 통해 차이를 만들어내야 합니다.</p>
 <p>여러분이 사업을 하든 영화를 보든 사람을 만나든 자기 리듬을 만들 수 있어야 합니다. 여유가 생긴 다음에 리듬을 만들겠다고 하는데, 나는 반대라고 생각합니다. 리듬을 먼저 만들어야 여유가 생깁니다. 그래야 자신이 하고 싶은 얘기만 하는 것이 아니라 상대가 하고 싶은 얘기를 들을 공간도 생깁니다.</p>
 <p>오즈는 자기가 잘하는 것을 반복하면서 자기만의 문법을 만들어낸 사람입니다. 그 문법을 알고 나면 오즈의 영화뿐 아니라 홍상수의 영화도, 빔 벤더스의 영화도 다르게 보입니다. 레데리2를 할 때에도 이전에는 보이지 않았던 것들이 보일 수 있습니다.</p>
-<p>그것이 얼마나 좋은 일입니까. 즐길 수 있는 세계가 그만큼 넓어지는 것인데 말입니다.</p></section><div class="endmark"><div class="em-dot"></div>끝까지 읽어주셔서 감사합니다.</div><section class="roll" id="credits" aria-label="크레딧"><div class="roll-stage"><div class="roll-inner"><div class="rl-end">끝</div><div class="rl-h">STILLS</div><div class="rl-f"><span>《외아들》</span><span>1936</span></div><div class="rl-f"><span>《토다가의 형제들》</span><span>1941</span></div><div class="rl-f"><span>《아버지가 있었다》</span><span>1942</span></div><div class="rl-f"><span>《만춘》</span><span>1949</span></div><div class="rl-f"><span>《맥추》</span><span>1951</span></div><div class="rl-f"><span>《동경 이야기》</span><span>1953</span></div><div class="rl-f"><span>《조춘》</span><span>1956</span></div><div class="rl-f"><span>《피안화》</span><span>1958</span></div><div class="rl-f"><span>《부초》</span><span>1959</span></div><div class="rl-f"><span>《안녕하세요》</span><span>1959</span></div><div class="rl-f"><span>《추일화》</span><span>1960</span></div><div class="rl-f"><span>《꽁치의 맛》</span><span>1962</span></div><div class="rl-h">SOURCE</div><p class="rl-p">Ozu-san 스틸 모음<br/>a2pcinema.com/ozu-san</p><p class="rl-p">이 책에 실린 영화 스틸은 오즈 야스지로 감독의 작품에서 가져온 장면입니다.<br/>각 장면의 저작권은 해당 영화의 권리자에게 있으며,<br/>이 책에서는 글의 분위기를 전하는 용도로만 사용했습니다.</p><div class="rl-h">THANK YOU</div><p class="rl-p">끝까지 읽어주셔서 감사합니다.</p></div></div></section></main>
+<p>그것이 얼마나 좋은 일입니까. 즐길 수 있는 세계가 그만큼 넓어지는 것인데 말입니다.</p></section><div class="endmark"><div class="em-dot"></div>끝까지 읽어주셔서 감사합니다.</div><section class="roll" id="credits" aria-label="크레딧"><div class="roll-stage"><div class="roll-inner"><div class="rl-end">끝</div><div class="rl-h">STILLS</div><div class="rl-f"><span>《외아들》</span><span>1936</span></div><div class="rl-f"><span>《토다가의 형제들》</span><span>1941</span></div><div class="rl-f"><span>《아버지가 있었다》</span><span>1942</span></div><div class="rl-f"><span>《만춘》</span><span>1949</span></div><div class="rl-f"><span>《맥추》</span><span>1951</span></div><div class="rl-f"><span>《동경 이야기》</span><span>1953</span></div><div class="rl-f"><span>《조춘》</span><span>1956</span></div><div class="rl-f"><span>《피안화》</span><span>1958</span></div><div class="rl-f"><span>《안녕하세요》</span><span>1959</span></div><div class="rl-f"><span>《부초》</span><span>1959</span></div><div class="rl-f"><span>《추일화》</span><span>1960</span></div><div class="rl-f"><span>《꽁치의 맛》</span><span>1962</span></div><div class="rl-h">SOURCE</div><p class="rl-p">Ozu-san 스틸 모음<br/>a2pcinema.com/ozu-san</p><p class="rl-p">이 책에 실린 영화 스틸은 오즈 야스지로 감독의 작품에서 가져온 장면입니다.<br/>각 장면의 저작권은 해당 영화의 권리자에게 있으며,<br/>이 책에서는 글의 분위기를 전하는 용도로만 사용했습니다.</p><div class="rl-h">THANK YOU</div><p class="rl-p">끝까지 읽어주셔서 감사합니다.</p></div></div></section></main>
 <button aria-label="차례로" class="iconbtn" id="toTop">☰</button>
 <div id="resumeBar"><span class="rb-go">이어읽기</span><span aria-label="닫기" class="rb-x">✕</span></div>
 <script>const bookStore={getItem(k){try{return localStorage.getItem('ozu_book_v1_'+k)}catch(e){return null}},setItem(k,v){try{localStorage.setItem('ozu_book_v1_'+k,v)}catch(e){}}};
